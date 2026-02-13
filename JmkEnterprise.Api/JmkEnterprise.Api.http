@@ -1,0 +1,6 @@
+@JmkEnterprise.Api_HostAddress = http://localhost:5269
+
+GET {{JmkEnterprise.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
